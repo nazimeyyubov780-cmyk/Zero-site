@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ZERO | Biznes & İnvestisiya</title>
+<meta name="description" content="ZERO ilə yatırım, biznes və passiv gəlir strategiyaları. Real qazanc imkanları.">
+<meta name="keywords" content="biznes, yatırım, investisiya, passiv gəlir, online biznes">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:title" content="ZERO | Biznes & İnvestisiya">
+<meta property="og:description" content="Real gəlir və biznes strategiyaları">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saytin.com">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #020617;
+  color: white;
+}
+
+/* HEADER */
+header {
+  padding: 100px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #0ea5e9, #9333ea);
+}
+
+header h1 {
+  font-size: 55px;
+  margin: 0;
+}
+
+header p {
+  opacity: 0.9;
+  font-size: 18px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border: none;
+  margin-top: 15px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: white;
+}
+
+.btn-email {
+  background: white;
+  color: black;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  background: #0f172a;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+/* SECTIONS */
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 50px 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #0f172a;
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* FORM */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.submit {
+  background: #38bdf8;
+  color: black;
+  margin-top: 10px;
+  width: 100%;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #020617;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>ZERO</h1>
+  <p>Yatırım & Biznes ilə real gəlir imkanları</p>
+
+  <!-- NÖMRƏNİ BURAYA YAZ -->
+  <button class="btn btn-whatsapp" onclick="whatsapp()">WhatsApp yaz</button>
+  <button class="btn btn-email" onclick="email()">Email göndər</button>
+</header>
+
+<nav>
+  <a href="#about">Haqqımızda</a>
+  <a href="#services">Xidmətlər</a>
+  <a href="#contact">Əlaqə</a>
+</nav>
+
+<section id="about">
+  <h2>Haqqımızda</h2>
+  <p>Biz insanlara yatırım, biznes və gəlir strategiyaları üzrə dəstək veririk.</p>
+</section>
+
+<section id="services">
+  <h2>Xidmətlər</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Yatırım Planı</h3>
+      <p>Daha az risk ilə daha çox qazanc.</p>
+    </div>
+
+    <div class="card">
+      <h3>Biznes Quraşdırma</h3>
+      <p>Online biznes yaratmaq dəstəyi.</p>
+    </div>
+
+    <div class="card">
+      <h3>Gəlir Strategiyası</h3>
+      <p>Passiv gəlir yolları və planlar.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Bizimlə əlaqə</h2>
+
+  <p>Email: nazimeyyubov780@gmail.com</p>
+
+  <h3>Mesaj göndər</h3>
+  <form onsubmit="sendMessage(event)">
+    <input type="text" placeholder="Adın" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Mesajın"></textarea>
+    <button class="btn submit">Göndər</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 ZERO | Bütün hüquqlar qorunur</p>
+</footer>
+
+<script>
+function whatsapp() {
+  // BURAYA ÖZ NÖMRƏNİ YAZ
+  window.open("https://wa.me/994XXXXXXXXX", "_blank");
+}
+
+function email() {
+  window.location.href = "mailto:nazimeyyubov780@gmail.com";
+}
+
+function sendMessage(e) {
+  e.preventDefault();
+  alert("Mesaj qəbul edildi! Tezliklə sizinlə əlaqə saxlanılacaq.");
+}
+</script>
+
+</body>
+</html>
